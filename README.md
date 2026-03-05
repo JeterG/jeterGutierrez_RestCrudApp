@@ -28,3 +28,7 @@ Establish the commit statement for the project StudentDbApplication.jav
 
 
     The purpose of the students.sql file is for services depending on your ide, that don't initialize a database with an installation of mysql to your computer.
+
+The reference diagram is based on the following provided image.
+
+![Diagram](diagram.png)
